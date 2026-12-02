@@ -1,6 +1,6 @@
 # 8-Point NTT Accelerator
 
-This project implements an 8-point Number Theoretic Transform (NTT) accelerator in Verilog-2001 for the [ARCH Lab hardware task](https://archlabs.us/apply/task26fhe/). The design is simulated using Icarus Verilog.
+This project implements an 8-point Number Theoretic Transform (NTT) accelerator in Verilog-2001. The design is simulated using Icarus Verilog.
 
 The initial implementation uses a single reusable butterfly datapath for all three stages of the transform, rather than separate hardware for each stage. A ROM stores the twiddle factors, while a finite-state machine (FSM) controls the transform sequence. In addition to this implementation, the project includes three experiments investigating inverse NTT support, larger transform sizes, and pipelined execution.
 
